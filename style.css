@@ -1,0 +1,96 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #000e23;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #67a4ff;
+  margin: 0;
+  display: flex;
+  min-height: 100vh;
+}
+
+.Home {
+  background-color: #000e23;
+  width: 200px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.Home a {
+  display: block;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  background-color: #5A6FD9;
+  border: 1px solid #2b099b;
+}
+
+.main {
+  flex: 1;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: #002aff;
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+p {
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+.explore {
+  background-color: #38BCE0;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 4px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  margin: 10px 0;
+}
+
+img[src="snow-penguin.gif"] {
+  max-width: 200px;
+  height: auto;
+  margin: 20px auto;
+  display: block;
+}
+
+.Galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.animal {
+  text-align: center;
+  border: 1px solid #4B6C8C;
+  border-radius: 8px;
+  padding: 10px;
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.animal img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.Final img {
+  max-width: 100%;
+  height: auto;
+  margin: 0px 10px 5px;
+}
+

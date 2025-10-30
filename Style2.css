@@ -1,0 +1,41 @@
+body{
+    background-image: url(Fundo.PNG);
+    background-repeat: no-repeat;    
+    background-size: cover;         
+    background-position: center; 
+    color: #ffffff;
+    background-color: #000e23;
+}
+.div1{
+    color: rgb(255, 255, 255);
+    position: absolute;
+    top: 150px;
+    left: 650px;
+}
+.div2{
+    position: absolute;
+    top: 500px;
+    left: 50px;
+}
+
+.img1{
+    width: 500px;
+    height: 500px;
+}
+.Home {
+  background-color: #000e23;
+  width: 200px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.Home a {
+  display: block;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  background-color: #5A6FD9;
+  border: 1px solid #2b099b;
+}
